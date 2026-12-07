@@ -66,6 +66,20 @@ For a one-step smoke test, set `STEPS=1` and add `--policy.optimizer_warmup_step
 - [Policy and runtime guide](./lerobot/src/lerobot/policies/perceptron_isaac/README.md)
 - [LeRobot user guide](./lerobot/AGENT_GUIDE.md)
 
+## Citation
+
+```bibtex
+@misc{perceptronteam2026isaac05perceptsscale,
+      title={Isaac 0.5: Percepts Scale Control},
+      author={Perceptron Team},
+      year={2026},
+      eprint={2612.07098},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.07098},
+}
+```
+
 ## License
 
 The code is available under the [Apache License 2.0](./LICENSE). Model weights and artifacts use the terms published in the Hugging Face repository.
